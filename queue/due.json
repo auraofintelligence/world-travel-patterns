@@ -1,16 +1,16 @@
 {
  "summary": {
-  "generated_on": "2026-11-29",
+  "generated_on": "2026-11-30",
   "mode": "public",
   "place_passes": 296,
-  "pattern_items": 2173,
+  "pattern_items": 2287,
   "by_reason": {
    "never-checked": 1356,
-   "source-changed": 740,
-   "source-dead": 71,
-   "over-budget": 6
+   "source-changed": 846,
+   "source-dead": 80,
+   "over-budget": 5
   },
-  "watch_checks": 1
+  "watch_checks": 4
  },
  "watch_checks": [
   {
@@ -18,6 +18,24 @@
    "what": "EU travel authorisation (ETIAS) for visa-exempt visitors.",
    "status": "date-unsettled",
    "last_checked": "2026-10-29"
+  },
+  {
+   "id": "cn-visa-waiver-2026",
+   "what": "China's 30-day visa waiver for ordinary Australian passports runs until 31 December 2026.",
+   "status": "scheduled-end",
+   "last_checked": "2026-10-31"
+  },
+  {
+   "id": "kr-keta-2026",
+   "what": "South Korea's K-ETA exemption for Australian passport holders runs until 31 December 2026.",
+   "status": "scheduled-end",
+   "last_checked": "2026-10-31"
+  },
+  {
+   "id": "by-visa-free-2026",
+   "what": "Belarus's 30-day visa-free entry for Australians runs until 31 December 2026.",
+   "status": "scheduled-end",
+   "last_checked": "2026-10-31"
   }
  ],
  "queue": [
@@ -46,13 +64,13 @@
     {
      "pattern": "australian-law-abroad",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 180
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 365
     },
     {
@@ -76,7 +94,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
@@ -98,7 +116,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -110,7 +128,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -122,19 +140,19 @@
     {
      "pattern": "entry",
      "reason": "source-dead",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -146,7 +164,7 @@
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -158,7 +176,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -180,25 +198,25 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "seasons-and-flow",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -210,7 +228,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -238,13 +256,13 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -256,7 +274,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
@@ -276,45 +294,51 @@
    ],
    "due": [
     {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "births-and-family-support",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -342,13 +366,19 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
+    },
+    {
+     "pattern": "digital-residency",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -374,6 +404,12 @@
    ],
    "due": [
     {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "drone-pilot-pathway",
      "reason": "never-checked",
      "age_days": null,
@@ -382,7 +418,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -394,7 +430,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     }
    ]
@@ -410,7 +446,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -422,13 +458,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 365
     },
     {
@@ -440,7 +476,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -486,7 +522,59 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
+     "budget_days": 90
+    },
+    {
+     "pattern": "works-and-purpose",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "ki",
+   "name": "Kiribati",
+   "kind": "country",
+   "tags": [
+    "oceania"
+   ],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 26,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -499,12 +587,6 @@
      "pattern": "year-ahead",
      "reason": "source-changed",
      "age_days": 28,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
      "budget_days": 90
     }
    ]
@@ -520,7 +602,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -532,19 +614,19 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "seasons-and-flow",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -556,7 +638,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
@@ -579,31 +661,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "births-and-family-support",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 26,
+     "budget_days": 180
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 21,
+     "age_days": 22,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -615,13 +703,13 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -637,19 +725,19 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -689,7 +777,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -707,7 +795,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -729,13 +817,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 365
     },
     {
@@ -747,7 +835,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -759,7 +847,13 @@
     {
      "pattern": "year-ahead",
      "reason": "source-dead",
-     "age_days": 27,
+     "age_days": 28,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -775,14 +869,20 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-dead",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 365
+    },
+    {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
     },
     {
      "pattern": "works-and-purpose",
@@ -793,7 +893,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-dead",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     }
    ]
@@ -809,7 +909,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -821,7 +921,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -833,7 +933,65 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "vu",
+   "name": "Vanuatu",
+   "kind": "country",
+   "tags": [
+    "oceania"
+   ],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "culture-cycles",
+     "reason": "source-dead",
+     "age_days": 30,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "seasons-and-flow",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "works-and-purpose",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 28,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
      "budget_days": 90
     }
    ]
@@ -849,7 +1007,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -867,13 +1025,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -886,46 +1044,6 @@
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "ki",
-   "name": "Kiribati",
-   "kind": "country",
-   "tags": [
-    "oceania"
-   ],
-   "due": [
-    {
-     "pattern": "culture-and-protocol",
-     "reason": "source-changed",
-     "age_days": 25,
-     "budget_days": 365
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "money-and-cost",
-     "reason": "source-changed",
-     "age_days": 24,
-     "budget_days": 90
-    },
-    {
-     "pattern": "works-and-purpose",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -947,7 +1065,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -959,13 +1077,13 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -987,7 +1105,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -999,7 +1117,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -1011,7 +1129,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
@@ -1057,13 +1175,13 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -1103,13 +1221,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -1121,7 +1239,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     }
    ]
@@ -1155,7 +1273,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -1173,7 +1291,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     }
    ]
@@ -1195,7 +1313,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -1207,7 +1325,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
@@ -1229,25 +1347,25 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -1259,53 +1377,13 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "vu",
-   "name": "Vanuatu",
-   "kind": "country",
-   "tags": [
-    "oceania"
-   ],
-   "due": [
-    {
-     "pattern": "culture-cycles",
-     "reason": "source-dead",
-     "age_days": 29,
-     "budget_days": 365
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "works-and-purpose",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 27,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -1345,7 +1423,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -1493,7 +1571,7 @@
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     }
    ]
@@ -1593,7 +1671,7 @@
     {
      "pattern": "zone-requirements",
      "reason": "source-dead",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     }
    ]
@@ -1616,7 +1694,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 180
     },
     {
@@ -1670,7 +1748,7 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
@@ -1688,7 +1766,7 @@
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -1726,7 +1804,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -1740,6 +1818,12 @@
      "reason": "never-checked",
      "age_days": null,
      "budget_days": 180
+    },
+    {
+     "pattern": "entry",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
     },
     {
      "pattern": "local-law",
@@ -1756,7 +1840,7 @@
     {
      "pattern": "visa-preparation",
      "reason": "over-budget",
-     "age_days": 470,
+     "age_days": 471,
      "budget_days": 90
     },
     {
@@ -1800,13 +1884,13 @@
     {
      "pattern": "visa-preparation",
      "reason": "over-budget",
-     "age_days": 470,
+     "age_days": 471,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -1826,19 +1910,25 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 101,
+     "age_days": 102,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -1858,25 +1948,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 101,
+     "age_days": 102,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -1896,31 +1998,31 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 101,
+     "age_days": 102,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -1940,43 +2042,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 101,
+     "age_days": 102,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -1990,37 +2092,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 101,
+     "age_days": 102,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -2039,38 +2147,38 @@
    "due": [
     {
      "pattern": "activities",
-     "reason": "over-budget",
-     "age_days": 100,
+     "reason": "source-changed",
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -2090,37 +2198,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -2140,31 +2254,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 26,
+     "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -2184,25 +2310,31 @@
     {
      "pattern": "activities",
      "reason": "over-budget",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     }
    ]
@@ -2216,49 +2348,55 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "births-and-family-support",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -2278,31 +2416,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -2322,35 +2472,47 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
      "reason": "source-changed",
      "age_days": 24,
      "budget_days": 90
@@ -2371,38 +2533,38 @@
    "due": [
     {
      "pattern": "activities",
-     "reason": "source-changed",
-     "age_days": 100,
+     "reason": "source-dead",
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -2422,31 +2584,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -2466,17 +2640,29 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
      "reason": "source-changed",
      "age_days": 24,
      "budget_days": 90
@@ -2498,31 +2684,31 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     }
    ]
@@ -2536,37 +2722,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -2580,43 +2766,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 21,
+     "age_days": 22,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -2636,31 +2822,31 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-dead",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -2680,31 +2866,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -2724,25 +2922,31 @@
     {
      "pattern": "activities",
      "reason": "over-budget",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -2762,13 +2966,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
@@ -2780,13 +2984,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -2806,13 +3010,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -2824,19 +3028,25 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-dead",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -2856,19 +3066,31 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
+     "budget_days": 90
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -2882,31 +3104,31 @@
     {
      "pattern": "activities",
      "reason": "over-budget",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
@@ -2926,37 +3148,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -2976,43 +3198,49 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3032,37 +3260,43 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3082,19 +3316,19 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -3114,49 +3348,55 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-dead",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3176,31 +3416,49 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "culture-cycles",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
+     "budget_days": 90
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3220,20 +3478,32 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 100,
+     "age_days": 101,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "citizenship",
+     "reason": "source-dead",
+     "age_days": 6,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "physical-residency",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
     },
     {
      "pattern": "zone-requirements",
@@ -3252,25 +3522,31 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 26,
+     "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
@@ -3290,7 +3566,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3314,13 +3590,13 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3346,7 +3622,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3358,13 +3634,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -3376,31 +3652,37 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
+    },
+    {
+     "pattern": "financial-infrastructure",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -3426,7 +3708,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3450,19 +3732,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3500,19 +3782,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3532,7 +3814,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3544,37 +3826,99 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
+     "budget_days": 90
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "psychoactive-substances",
+     "reason": "source-changed",
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "ma",
+   "name": "Morocco",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "culture-cycles",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 30,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3594,7 +3938,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3624,7 +3968,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -3636,13 +3980,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
+     "budget_days": 90
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 28,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3680,7 +4030,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3692,25 +4042,25 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -3730,7 +4080,7 @@
     {
      "pattern": "affection-and-relationships",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3754,19 +4104,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 29,
+     "age_days": 30,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -3786,7 +4136,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3816,7 +4166,7 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3828,7 +4178,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -3854,13 +4204,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3880,7 +4230,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3898,7 +4248,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -3908,15 +4258,27 @@
      "budget_days": 180
     },
     {
+     "pattern": "entry",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3936,7 +4298,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3948,13 +4310,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3974,7 +4336,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -3992,13 +4354,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-dead",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -4011,6 +4373,86 @@
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "aq",
+   "name": "Antarctica",
+   "kind": "territory",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "affection-and-relationships",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "births-and-family-support",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "consular",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "health-entry",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "languages",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 28,
+     "budget_days": 90
+    },
+    {
+     "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
+    },
+    {
+     "pattern": "psychoactive-substances",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "seasons-and-flow",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -4030,19 +4472,51 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "bs",
+   "name": "Bahamas",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "source-changed",
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -4056,7 +4530,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4068,7 +4542,51 @@
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "bd",
+   "name": "Bangladesh",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -4088,7 +4606,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4100,13 +4618,39 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "bz",
+   "name": "Belize",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-dead",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4126,7 +4670,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4136,9 +4680,15 @@
      "budget_days": 180
     },
     {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 26,
+     "budget_days": 365
+    },
+    {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -4150,19 +4700,19 @@
     {
      "pattern": "entry",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -4188,37 +4738,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-dead",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -4232,25 +4782,25 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -4270,7 +4820,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4294,7 +4844,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -4306,19 +4856,19 @@
     {
      "pattern": "entry",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "local-law",
      "reason": "source-dead",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -4350,7 +4900,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4366,6 +4916,12 @@
      "budget_days": 365
     },
     {
+     "pattern": "culture-cycles",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 365
+    },
+    {
      "pattern": "drone-pilot-pathway",
      "reason": "never-checked",
      "age_days": null,
@@ -4374,19 +4930,19 @@
     {
      "pattern": "entry",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-dead",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -4412,19 +4968,19 @@
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4444,37 +5000,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4494,7 +5056,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4506,13 +5068,51 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "bi",
+   "name": "Burundi",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -4532,13 +5132,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
@@ -4550,13 +5150,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -4576,7 +5176,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4594,19 +5194,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4626,13 +5226,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "affection-and-relationships",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -4644,7 +5244,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -4656,25 +5256,25 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -4688,69 +5288,63 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     }
    ]
   },
   {
-   "place": "km",
-   "name": "Comoros",
+   "place": "co",
+   "name": "Colombia",
    "kind": "country",
    "tags": [],
    "due": [
     {
      "pattern": "activities",
-     "reason": "source-dead",
-     "age_days": 28,
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 180
     },
     {
-     "pattern": "entry",
-     "reason": "source-dead",
-     "age_days": 28,
-     "budget_days": 90
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
-     "pattern": "visa-preparation",
-     "reason": "source-dead",
-     "age_days": 24,
-     "budget_days": 90
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "never-checked",
-     "age_days": null,
+     "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -4770,29 +5364,41 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
      "reason": "source-changed",
      "age_days": 24,
      "budget_days": 90
@@ -4814,7 +5420,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4826,13 +5432,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -4858,25 +5464,37 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -4896,20 +5514,32 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
@@ -4928,13 +5558,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
@@ -4946,19 +5576,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -4984,25 +5614,25 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5022,31 +5652,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5066,7 +5708,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5078,7 +5720,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5096,7 +5738,7 @@
     {
      "pattern": "entry",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5104,6 +5746,12 @@
      "reason": "never-checked",
      "age_days": null,
      "budget_days": 365
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 26,
+     "budget_days": 90
     },
     {
      "pattern": "year-ahead",
@@ -5115,6 +5763,50 @@
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "fo",
+   "name": "Faroe Islands",
+   "kind": "territory",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "culture-cycles",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "money-and-cost",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
+    },
+    {
+     "pattern": "psychoactive-substances",
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -5134,7 +5826,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5154,7 +5846,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
@@ -5166,13 +5858,63 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "gl",
+   "name": "Greenland",
+   "kind": "territory",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "culture-cycles",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "psychoactive-substances",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -5198,7 +5940,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -5210,13 +5952,13 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -5230,7 +5972,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5242,7 +5984,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5262,7 +6004,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5274,13 +6016,13 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -5300,7 +6042,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5318,7 +6060,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5338,7 +6080,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
@@ -5350,13 +6092,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5376,38 +6118,56 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "births-and-family-support",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
@@ -5426,19 +6186,25 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -5452,31 +6218,31 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5496,13 +6262,13 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5514,7 +6280,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5532,6 +6298,12 @@
    "tags": [],
    "due": [
     {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "drone-pilot-pathway",
      "reason": "never-checked",
      "age_days": null,
@@ -5540,13 +6312,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5566,7 +6338,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5578,8 +6350,14 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 27,
+     "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
@@ -5598,25 +6376,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     }
    ]
@@ -5630,7 +6420,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5648,13 +6438,13 @@
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -5674,31 +6464,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5718,13 +6514,19 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "never-checked",
      "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "citizenship",
+     "reason": "source-dead",
+     "age_days": 6,
      "budget_days": 180
     },
     {
@@ -5736,19 +6538,69 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
+    },
+    {
+     "pattern": "physical-residency",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "mg",
+   "name": "Madagascar",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -5768,13 +6620,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -5794,25 +6646,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5832,7 +6696,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5844,7 +6708,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5861,6 +6725,12 @@
    "kind": "country",
    "tags": [],
    "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "never-checked",
@@ -5880,9 +6750,15 @@
      "budget_days": 180
     },
     {
+     "pattern": "entry",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -5894,7 +6770,7 @@
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5914,7 +6790,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -5938,7 +6814,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5950,7 +6826,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -5970,13 +6846,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -5988,13 +6864,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6014,19 +6890,25 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -6038,13 +6920,57 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "ng",
+   "name": "Nigeria",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
      "budget_days": 90
     }
    ]
@@ -6058,25 +6984,25 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -6096,37 +7022,37 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 17,
+     "age_days": 18,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 17,
+     "age_days": 18,
      "budget_days": 90
     },
     {
@@ -6146,31 +7072,31 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -6190,26 +7116,38 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
@@ -6228,43 +7166,49 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -6284,7 +7228,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6308,19 +7252,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -6346,7 +7290,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6358,7 +7302,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -6370,13 +7314,13 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6388,39 +7332,7 @@
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "vc",
-   "name": "Saint Vincent and the Grenadines",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "activities",
-     "reason": "source-dead",
-     "age_days": 28,
-     "budget_days": 90
-    },
-    {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "never-checked",
-     "age_days": null,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -6431,6 +7343,12 @@
    "kind": "country",
    "tags": [],
    "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "never-checked",
@@ -6450,59 +7368,21 @@
      "budget_days": 180
     },
     {
+     "pattern": "entry",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "sn",
-   "name": "Senegal",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "activities",
-     "reason": "source-dead",
-     "age_days": 28,
-     "budget_days": 90
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "visa-preparation",
-     "reason": "source-dead",
-     "age_days": 26,
-     "budget_days": 90
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6522,19 +7402,19 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -6566,7 +7446,7 @@
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6586,7 +7466,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6598,19 +7478,25 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -6630,7 +7516,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6648,25 +7534,25 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6692,7 +7578,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6712,31 +7598,75 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "sr",
+   "name": "Suriname",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "activities",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "entry",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "never-checked",
+     "age_days": null,
      "budget_days": 90
     },
     {
@@ -6756,37 +7686,43 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -6806,37 +7742,37 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -6850,7 +7786,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6862,19 +7798,19 @@
     {
      "pattern": "entry",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6900,7 +7836,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6912,13 +7848,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -6938,7 +7874,7 @@
     {
      "pattern": "activities",
      "reason": "source-dead",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -6962,7 +7898,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -7000,13 +7936,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     }
    ]
@@ -7020,13 +7956,13 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -7038,7 +7974,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -7058,7 +7994,7 @@
     {
      "pattern": "activities",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -7080,9 +8016,15 @@
      "budget_days": 180
     },
     {
+     "pattern": "entry",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -7094,7 +8036,7 @@
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -7114,7 +8056,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
@@ -7126,19 +8068,19 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 90
     },
     {
@@ -7164,13 +8106,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7190,7 +8132,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -7202,45 +8144,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "bi",
-   "name": "Burundi",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7266,13 +8176,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -7292,7 +8202,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7318,7 +8228,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7344,13 +8254,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7382,7 +8292,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7402,25 +8312,31 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7440,19 +8356,19 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7472,19 +8388,19 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7510,7 +8426,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7530,7 +8446,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -7542,13 +8458,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7574,7 +8490,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7600,25 +8516,25 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -7638,19 +8554,19 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "visa-preparation",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7670,7 +8586,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 180
     },
     {
@@ -7682,13 +8598,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7714,51 +8630,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "mg",
-   "name": "Madagascar",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "culture-and-protocol",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7784,13 +8662,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7816,13 +8694,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7854,7 +8732,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7886,7 +8764,39 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "mz",
+   "name": "Mozambique",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-changed",
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7904,12 +8814,6 @@
    "tags": [],
    "due": [
     {
-     "pattern": "culture-and-protocol",
-     "reason": "source-dead",
-     "age_days": 25,
-     "budget_days": 365
-    },
-    {
      "pattern": "drone-pilot-pathway",
      "reason": "never-checked",
      "age_days": null,
@@ -7918,13 +8822,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7950,7 +8854,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -7962,8 +8866,46 @@
    ]
   },
   {
-   "place": "ng",
-   "name": "Nigeria",
+   "place": "om",
+   "name": "Oman",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-changed",
+     "age_days": 24,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 18,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "pk",
+   "name": "Pakistan",
    "kind": "country",
    "tags": [],
    "due": [
@@ -7976,19 +8918,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
-    },
-    {
-     "pattern": "visa-preparation",
-     "reason": "source-changed",
-     "age_days": 26,
-     "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8008,13 +8944,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8034,7 +8970,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -8046,13 +8982,51 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "sn",
+   "name": "Senegal",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
+    },
+    {
+     "pattern": "visa-preparation",
+     "reason": "source-dead",
+     "age_days": 27,
+     "budget_days": 90
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "source-changed",
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8082,9 +9056,15 @@
      "budget_days": 180
     },
     {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
+    },
+    {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8108,15 +9088,21 @@
      "budget_days": 180
     },
     {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
+    },
+    {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8140,15 +9126,21 @@
      "budget_days": 180
     },
     {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
+    },
+    {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8172,15 +9164,21 @@
      "budget_days": 180
     },
     {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
+    },
+    {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8206,13 +9204,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8232,7 +9230,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -8244,13 +9242,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8276,13 +9274,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8308,13 +9306,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -8340,13 +9338,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8366,7 +9364,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -8378,13 +9376,13 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     },
     {
@@ -8410,7 +9408,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -8420,15 +9418,21 @@
      "budget_days": 180
     },
     {
+     "pattern": "intellectual-property",
+     "reason": "source-changed",
+     "age_days": 6,
+     "budget_days": 180
+    },
+    {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     }
    ]
@@ -8448,7 +9452,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -8460,19 +9464,19 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -8498,7 +9502,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -8516,19 +9520,19 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
@@ -8554,7 +9558,7 @@
     {
      "pattern": "affection-and-relationships",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -8566,7 +9570,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -8578,19 +9582,19 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -8602,7 +9606,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -8622,7 +9626,7 @@
     {
      "pattern": "affection-and-relationships",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -8634,7 +9638,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -8646,61 +9650,23 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 23,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "co",
-   "name": "Colombia",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "culture-and-protocol",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "source-changed",
-     "age_days": 23,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "money-and-cost",
      "reason": "source-changed",
      "age_days": 24,
      "budget_days": 90
@@ -8722,25 +9688,31 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -8760,7 +9732,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -8786,7 +9758,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -8806,7 +9778,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -8856,7 +9828,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -8881,74 +9853,6 @@
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "aq",
-   "name": "Antarctica",
-   "kind": "territory",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "affection-and-relationships",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "births-and-family-support",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "consular",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "health-entry",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "languages",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "money-and-cost",
-     "reason": "source-changed",
-     "age_days": 23,
-     "budget_days": 90
-    },
-    {
-     "pattern": "psychoactive-substances",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "seasons-and-flow",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -8998,7 +9902,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9060,7 +9964,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9086,7 +9990,7 @@
     {
      "pattern": "affection-and-relationships",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9098,7 +10002,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9108,9 +10012,15 @@
      "budget_days": 180
     },
     {
+     "pattern": "intellectual-property",
+     "reason": "source-changed",
+     "age_days": 6,
+     "budget_days": 180
+    },
+    {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     }
    ]
@@ -9124,57 +10034,37 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "source-changed",
+     "age_days": 23,
+     "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "fo",
-   "name": "Faroe Islands",
-   "kind": "territory",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "money-and-cost",
-     "reason": "source-changed",
-     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -9224,7 +10114,7 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9237,50 +10127,6 @@
      "pattern": "year-ahead",
      "reason": "never-checked",
      "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "gl",
-   "name": "Greenland",
-   "kind": "territory",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "culture-cycles",
-     "reason": "source-changed",
-     "age_days": 23,
-     "budget_days": 365
-    },
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "psychoactive-substances",
-     "reason": "source-changed",
-     "age_days": 23,
-     "budget_days": 90
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "source-changed",
-     "age_days": 23,
      "budget_days": 90
     },
     {
@@ -9306,13 +10152,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9330,19 +10176,19 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9368,13 +10214,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9392,19 +10238,19 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9430,13 +10276,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9448,19 +10294,19 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9492,13 +10338,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9530,13 +10376,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9548,19 +10394,19 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9586,13 +10432,13 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9604,13 +10450,13 @@
     {
      "pattern": "money-and-cost",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9654,7 +10500,7 @@
     {
      "pattern": "year-ahead",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9674,7 +10520,7 @@
     {
      "pattern": "affection-and-relationships",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
@@ -9698,39 +10544,13 @@
     {
      "pattern": "psychoactive-substances",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "bs",
-   "name": "Bahamas",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "local-law",
-     "reason": "source-changed",
-     "age_days": 22,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "source-changed",
-     "age_days": 22,
      "budget_days": 90
     }
    ]
@@ -9744,57 +10564,25 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
      "pattern": "local-law",
-     "reason": "source-changed",
-     "age_days": 22,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "om",
-   "name": "Oman",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
      "age_days": 23,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "local-law",
-     "reason": "source-changed",
-     "age_days": 17,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
      "budget_days": 90
     }
    ]
@@ -9808,13 +10596,13 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 365
     },
     {
@@ -9826,33 +10614,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "bd",
-   "name": "Bangladesh",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -9884,7 +10646,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -9910,7 +10672,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 365
     },
     {
@@ -9936,13 +10698,13 @@
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -9968,7 +10730,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -9988,7 +10750,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 365
     },
     {
@@ -10000,7 +10762,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10020,13 +10782,19 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "source-dead",
+     "age_days": 24,
+     "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10046,8 +10814,14 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "source-changed",
+     "age_days": 29,
+     "budget_days": 365
     },
     {
      "pattern": "zone-requirements",
@@ -10066,7 +10840,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -10078,65 +10852,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "ma",
-   "name": "Morocco",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "culture-and-protocol",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "culture-cycles",
-     "reason": "source-changed",
-     "age_days": 23,
-     "budget_days": 365
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "mz",
-   "name": "Mozambique",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10156,39 +10872,13 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
-     "budget_days": 365
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "pk",
-   "name": "Pakistan",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "drone-pilot-pathway",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10220,7 +10910,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10246,7 +10936,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 25,
+     "age_days": 26,
      "budget_days": 365
     },
     {
@@ -10272,13 +10962,13 @@
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10302,9 +10992,15 @@
      "budget_days": 180
     },
     {
+     "pattern": "intellectual-property",
+     "reason": "source-dead",
+     "age_days": 6,
+     "budget_days": 180
+    },
+    {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10342,7 +11038,7 @@
     {
      "pattern": "culture-cycles",
      "reason": "source-changed",
-     "age_days": 27,
+     "age_days": 28,
      "budget_days": 365
     },
     {
@@ -10428,7 +11124,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10448,13 +11144,13 @@
     {
      "pattern": "drone-pilot-pathway",
      "reason": "source-changed",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     }
    ]
@@ -10468,13 +11164,13 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-dead",
-     "age_days": 23,
+     "age_days": 24,
      "budget_days": 180
     },
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     },
     {
@@ -10486,7 +11182,7 @@
     {
      "pattern": "languages",
      "reason": "source-changed",
-     "age_days": 28,
+     "age_days": 29,
      "budget_days": 365
     }
    ]
@@ -10572,7 +11268,7 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -10608,7 +11304,7 @@
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 26,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -10724,135 +11420,7 @@
     {
      "pattern": "zone-requirements",
      "reason": "source-dead",
-     "age_days": 26,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
-   "place": "ec/galapagos",
-   "name": "Galápagos Islands",
-   "kind": "island-group",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "affection-and-relationships",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "ancient-sites-and-mysteries",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "births-and-family-support",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "citizenship",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "collective-ownership",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "culture-and-protocol",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "culture-cycles",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "digital-residency",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "enterprise-establishment",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "financial-infrastructure",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "intellectual-property",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "languages",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "local-law",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "money-and-cost",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "physical-residency",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "psychoactive-substances",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "research-and-enterprise",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 180
-    },
-    {
-     "pattern": "seasons-and-flow",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 365
-    },
-    {
-     "pattern": "year-ahead",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
-     "reason": "source-dead",
-     "age_days": 24,
+     "age_days": 27,
      "budget_days": 90
     }
    ]
@@ -10944,7 +11512,7 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -10986,7 +11554,7 @@
     {
      "pattern": "zone-requirements",
      "reason": "source-changed",
-     "age_days": 22,
+     "age_days": 23,
      "budget_days": 90
     }
    ]
@@ -11006,7 +11574,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 180
     },
     {
@@ -11078,7 +11646,7 @@
     {
      "pattern": "local-law",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 90
     },
     {
@@ -11140,7 +11708,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 180
     },
     {
@@ -11200,7 +11768,7 @@
     {
      "pattern": "local-law",
      "reason": "source-dead",
-     "age_days": 17,
+     "age_days": 18,
      "budget_days": 90
     },
     {
@@ -11280,7 +11848,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -11384,7 +11952,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 180
     },
     {
@@ -11542,7 +12110,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -11670,7 +12238,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -11804,7 +12372,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -11932,7 +12500,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -12066,7 +12634,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -12200,7 +12768,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -12304,7 +12872,7 @@
     {
      "pattern": "ancient-sites-and-mysteries",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 180
     },
     {
@@ -12462,7 +13030,7 @@
     {
      "pattern": "culture-and-protocol",
      "reason": "source-changed",
-     "age_days": 24,
+     "age_days": 25,
      "budget_days": 365
     },
     {
@@ -13766,20 +14334,6 @@
    ]
   },
   {
-   "place": "bz",
-   "name": "Belize",
-   "kind": "country",
-   "tags": [],
-   "due": [
-    {
-     "pattern": "zone-requirements",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    }
-   ]
-  },
-  {
    "place": "bw",
    "name": "Botswana",
    "kind": "country",
@@ -13790,6 +14344,38 @@
      "reason": "never-checked",
      "age_days": null,
      "budget_days": 180
+    },
+    {
+     "pattern": "zone-requirements",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    }
+   ]
+  },
+  {
+   "place": "km",
+   "name": "Comoros",
+   "kind": "country",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "drone-pilot-pathway",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
     },
     {
      "pattern": "zone-requirements",
@@ -13978,8 +14564,8 @@
    ]
   },
   {
-   "place": "sr",
-   "name": "Suriname",
+   "place": "vc",
+   "name": "Saint Vincent and the Grenadines",
    "kind": "country",
    "tags": [],
    "due": [
@@ -13997,12 +14583,6 @@
     },
     {
      "pattern": "year-ahead",
-     "reason": "never-checked",
-     "age_days": null,
-     "budget_days": 90
-    },
-    {
-     "pattern": "zone-requirements",
      "reason": "never-checked",
      "age_days": null,
      "budget_days": 90
@@ -14670,6 +15250,128 @@
      "reason": "never-checked",
      "age_days": null,
      "budget_days": 365
+    }
+   ]
+  },
+  {
+   "place": "ec/galapagos",
+   "name": "Galápagos Islands",
+   "kind": "island-group",
+   "tags": [],
+   "due": [
+    {
+     "pattern": "affection-and-relationships",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "ancient-sites-and-mysteries",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "births-and-family-support",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "citizenship",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "collective-ownership",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "culture-and-protocol",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "culture-cycles",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "digital-residency",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "enterprise-establishment",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "financial-infrastructure",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "intellectual-property",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "languages",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "local-law",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "money-and-cost",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "physical-residency",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "psychoactive-substances",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
+    },
+    {
+     "pattern": "research-and-enterprise",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 180
+    },
+    {
+     "pattern": "seasons-and-flow",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 365
+    },
+    {
+     "pattern": "year-ahead",
+     "reason": "never-checked",
+     "age_days": null,
+     "budget_days": 90
     }
    ]
   },
